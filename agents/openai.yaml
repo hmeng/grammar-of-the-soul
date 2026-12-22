@@ -1,0 +1,14 @@
+interface:
+  display_name: Grammar of the Soul
+  short_description: Put personal experiences into words through Scripture
+  default_prompt: Use $grammar-of-the-soul to help me name what I am experiencing
+    and explore it through Scripture.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
