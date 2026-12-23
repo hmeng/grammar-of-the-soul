@@ -1,18 +1,26 @@
 # A Grammar of the Soul
 
-Find words for what you’re experiencing by reading Scripture in context.
+Have you ever said “I’m happy for her” and meant it, then cried on the way home?
 
-> **Someone might say**  
-> “I’m glad my friend got the job. Why did I cry on the way home?”
->
-> **One possible way to put it**  
-> “I wanted her to get the call. I hadn’t realized how long I’ve been waiting for mine.”
+Sometimes you know exactly what happened and still can’t quite say what you feel. You can start there. Tell the story in a sentence or two, even if all you have is the part you keep replaying.
+
+The Bible gives us ways to say things like *I trust you* and *How much longer?* in the same breath. That’s what “grammar” means here. It’s how the pieces of an experience fit together. This skill reads Scripture from a Reformed Christian perspective and offers words you can try out, change, or set aside.
+
+Suppose a friend just got the job she wanted. On that drive home, you might find yourself thinking,
+
+> I wanted her to get the call. I hadn’t realized how long I’ve been waiting for mine.
 
 Romans 12:15 asks Christians to share in one another’s joy and grief. What if you’re the friend at the celebration and the person who needs someone to sit with you afterward? You might be grieving a hope of your own. Or you might be afraid the new job will change the friendship. What did you find yourself missing on the way home?
 
 That’s an imagined example. The first-person line is original, and the question is an invitation to correct the reading.
 
 ## Try it in a chat
+
+You can start with a moment, a question, or a Bible passage. If you’re stuck, try filling in one blank.
+
+> I thought I’d feel relieved when _____. Can you help me find words for what I’m feeling instead?
+
+You can also ask for something specific, like “Give me one sentence,” “Show me where you see that in the passage,” or “Can we stay with the story a little longer?”
 
 Open [SKILL.md](SKILL.md), copy from the heading **Grammar of the Soul** to the end, and paste it into a new chat with your own question. For a shorter introduction, try this prompt.
 
@@ -31,7 +39,7 @@ There’s also a [collection of reflections on the Psalms](https://a-grammar-of-
 
 This is a text-only [Agent Skill](https://agentskills.io/specification). It includes no scripts, API keys, or external services. Your chosen AI tool processes what you type. Keep private details out of public issues and examples.
 
-**Before installing**, know that this skill invites the assistant to use a Reformed Christian perspective for personal questions and follow-ups, even without an explicit request for Scripture. For occasional use, paste the instructions in a single chat instead.
+**Before installing**, know that the skill can respond to a personal reflection or follow-up from a Reformed Christian perspective even if you haven’t asked for a Bible passage. It’s designed to skip routine tasks, calculations and factual lookups. You can ask for just the words you need, a secular response or a closer look at the passage. For occasional use, paste the instructions into a single chat.
 
 For your user account on macOS or Linux, run the following in a terminal with Git installed.
 
