@@ -39,7 +39,7 @@ There’s also a [collection of reflections on the Psalms](https://a-grammar-of-
 
 This is a text-only [Agent Skill](https://agentskills.io/specification). It includes no scripts, API keys, or external services. Your chosen AI tool processes what you type. Keep private details out of public issues and examples.
 
-**Before installing**, know that the skill can respond to a personal reflection or follow-up from a Reformed Christian perspective even if you haven’t asked for a Bible passage. It’s designed to skip routine tasks, calculations and factual lookups. You can ask for just the words you need, a secular response or a closer look at the passage. For occasional use, paste the instructions into a single chat.
+**Before installing**, know that this skill invites the assistant to use a Reformed Christian perspective for personal questions and follow-ups, even without an explicit request for Scripture. For occasional use, paste the instructions in a single chat instead.
 
 For your user account on macOS or Linux, run the following in a terminal with Git installed.
 
