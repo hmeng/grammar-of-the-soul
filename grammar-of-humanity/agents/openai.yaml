@@ -1,0 +1,14 @@
+interface:
+  display_name: Grammar of Humanity
+  short_description: Find words for an experience through texts you choose
+  default_prompt: Use $grammar-of-humanity to help me put an experience into words
+    through texts I choose.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -63,6 +63,10 @@ Read the whole passage. Can you tell what the text says, what the assistant infe
 
 Scripture is authoritative. An AI interpretation can be mistaken. Weigh significant counsel through Scripture, prayer, and trusted Christian community.
 
+## Grammar of Humanity
+
+[Grammar of Humanity](grammar-of-humanity/SKILL.md) is a companion skill for exploring an experience through texts you choose, from a play to a journal entry or a mathematical proof. To install it separately, copy the [grammar-of-humanity](grammar-of-humanity/) folder into `~/.agents/skills/`.
+
 ## Contribute
 
 Propose a change with a fictional example, a passage in context, and a detail that would change your interpretation. Please mark original wording clearly and verify any quotations against the named translation.
